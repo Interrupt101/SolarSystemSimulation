@@ -1,0 +1,2 @@
+D:\OpenGL Projects\Hello World\SolarSystem\SolarSystem\x64\Debug\freeglutd.dll
+D:\OpenGL Projects\Hello World\SolarSystem\SolarSystem\SolarSystem\x64\Debug\SolarSys.B5A6C271.Up2Date

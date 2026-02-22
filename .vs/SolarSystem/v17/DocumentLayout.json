@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:planet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:load_textures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\SolarSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:SolarSystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\constants.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:constants.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:planet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17BA6805-C102-47B9-AB93-2BDE5ACD2F5F}|SolarSystem.vcxproj|solutionrelative:load_textures.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "constants.h",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\constants.h",
+              "RelativeDocumentMoniker": "constants.h",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\constants.h",
+              "RelativeToolTip": "constants.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-22T00:45:03.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "planet.cpp",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.cpp",
+              "RelativeDocumentMoniker": "planet.cpp",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.cpp",
+              "RelativeToolTip": "planet.cpp",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAAAOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-22T00:38:52.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "planet.h",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.h",
+              "RelativeDocumentMoniker": "planet.h",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\planet.h",
+              "RelativeToolTip": "planet.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-22T00:38:47.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "load_textures.h",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.h",
+              "RelativeDocumentMoniker": "load_textures.h",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.h",
+              "RelativeToolTip": "load_textures.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-21T23:38:21.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "load_textures.cpp",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.cpp",
+              "RelativeDocumentMoniker": "load_textures.cpp",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\load_textures.cpp",
+              "RelativeToolTip": "load_textures.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T23:38:13.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SolarSystem.cpp",
+              "DocumentMoniker": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\SolarSystem.cpp",
+              "RelativeDocumentMoniker": "SolarSystem.cpp",
+              "ToolTip": "D:\\OpenGL Projects\\Hello World\\SolarSystem\\SolarSystem\\SolarSystem.cpp",
+              "RelativeToolTip": "SolarSystem.cpp",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAOAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T22:02:14.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

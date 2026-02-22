@@ -1,0 +1,11 @@
+﻿  load_textures.cpp
+  planet.cpp
+D:\OpenGL Projects\Hello World\SolarSystem\SolarSystem\planet.cpp(289,38): warning C4477: 'snprintf' : format string '%lu' requires an argument of type 'unsigned long', but variadic argument 1 has type 'unsigned __int64'
+      D:\OpenGL Projects\Hello World\SolarSystem\SolarSystem\planet.cpp(289,38):
+      consider using '%zu' in the format string
+  
+  SolarSystem.cpp
+  Generating Code...
+  SolarSystem.vcxproj -> D:\OpenGL Projects\Hello World\SolarSystem\SolarSystem\x64\Debug\SolarSystem.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
