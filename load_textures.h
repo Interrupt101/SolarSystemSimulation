@@ -1,6 +1,9 @@
-#pragma once
+// #pragma once
+#ifdef __APPLE__
+#include <GLUT/glut.h>
+#else
 #include <GL/glut.h>
-
+#endif
 extern GLuint earthTextureID;
 extern GLuint venusTextureID;
 extern GLuint marsTextureID;
